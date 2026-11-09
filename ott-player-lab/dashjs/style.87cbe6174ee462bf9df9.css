@@ -494,6 +494,7 @@ body {
     font-size: 0.85rem;
 }
 
+.custom-manifest-form select,
 .custom-manifest-form input {
     box-sizing: border-box;
     width: 100%;
@@ -506,6 +507,7 @@ body {
 }
 
 .custom-manifest-form input:focus-visible,
+.custom-manifest-form select:focus-visible,
 .custom-manifest-form button:focus-visible {
     outline: 2px solid #07bf26;
     outline-offset: 2px;
@@ -521,8 +523,13 @@ body {
     cursor: pointer;
 }
 
-.custom-manifest-form button:hover {
+.custom-manifest-form button:hover:not(:disabled) {
     background: #08d52b;
+}
+
+.custom-manifest-form button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
 }
 
 #custom-manifest-error {
