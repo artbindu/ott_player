@@ -1,6 +1,6 @@
 {
   "name": "mediaplayer",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "description": "create a custom media player using native html",
   "main": "http-server -p 54322 -o",
   "scripts": {
